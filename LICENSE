@@ -1,8 +1,16 @@
 SPDX-License-Identifier: MIT
+License: MIT (see below). This file covers the code in this repository
+(gen.py, main.py) and the entry image it renders.
+Revision V153r1 (27 Nov 2026): the covered code was revised in-session to
+fix the masthead title being covered by balloon-art clouds and to replace
+the AWACS ALSO item with the verified gold price; the MIT terms below are
+unchanged by that revision.
 
 MIT License
 
 Copyright (c) 2026 Bk7mddwRG1DvamEv9nfpTHmJWxZRZ5B7BWWtGbE9aA1G
+Copyright holder: the b157 entrant for make.fun news-image-20261126
+(layout V153, revised to V153r1 in-session 27 Nov 2026).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
